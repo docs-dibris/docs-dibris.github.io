@@ -17,7 +17,7 @@ nav_order: 5
 # Seminars schedule 2026
 
 {: .highlight }
-The next meeting is scheduled for **Christian Daniele** and **Christoffer Lind Andersen**'s seminar, on **Tuesday, December 1** at 14:30 in Room 322. 
+The next meeting is scheduled for **Gabriele Romano**'s seminar, on **Tuesday, December 9** at 14:30 in Room 322. 
 
 {: .note }
 All seminars are streamed on Microsoft Teams. Code to join: wfogmsx <!-- change -->
@@ -248,10 +248,10 @@ This schedule is subject to changes. If you see typos or cannot be present on yo
         <td>Verfication of Broadcast Networks</td>
     </tr>
     <tr>
-        <td rowspan="1"></td>
+        <td rowspan="1"><a href="/assets/seminar-flyers/seminar_26/seminar_22.pdf" download>download</a></td>
         <td rowspan="1">Wed 9 Dec<br>14:30-15:00<br>Room 322</td>
         <td>Gabriele Romano</td>
-        <td>TBA</td>
+        <td>Detecting Impulsive Movements in Motion-Capture Data: Hand-Crafted Descriptors versus Recurrent Neural Networks</td>
     </tr>
     <!-- <tr>
         <td>TBA</td>
